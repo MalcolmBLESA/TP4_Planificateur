@@ -9,6 +9,7 @@
 #include "ouvrirpince.h"
 #include "allera.h"
 #include "attendre.h"
+#include "rotation.h"
 
 
 
@@ -65,6 +66,16 @@ int main() {
             if (fichier >> temps) {
                 plan.ajouter(new Attendre(temps));
                 journal << "AJOUTE: ATTENDRE " << temps << std::endl;
+            } else {
+                ligneValide = false;
+            }
+
+        }
+        else if (commande == "ROTATION") {
+            float m_angle;
+            if (fichier >> m_angle) {
+                plan.ajouter(new Rotation(m_angle));
+                journal << "AJOUTE: ROTATION " << m_angle << std::endl;
             } else {
                 ligneValide = false;
             }

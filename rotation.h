@@ -1,11 +1,16 @@
 #ifndef ROTATION_H
 #define ROTATION_H
+#include "actionrobot.h"
 
 
-class rotation
+class Rotation : public ActionRobot
 {
+private:
+    int m_angle;
 public:
-    rotation();
+    Rotation(float p_angle);
+    void executer(ContexteRobot& ctx) override;
+    void afficherNom()const override;
 };
 
 #endif // ROTATION_H

@@ -12,6 +12,7 @@ SOURCES += \
         fermerpince.cpp \
         main.cpp \
         ouvrirpince.cpp \
+        rotation.cpp \
         sequenceactions.cpp
 
 HEADERS += \
@@ -22,4 +23,5 @@ HEADERS += \
     deplacer.h \
     fermerpince.h \
     ouvrirpince.h \
+    rotation.h \
     sequenceactions.h

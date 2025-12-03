@@ -1,6 +1,6 @@
 #ifndef CONTEXTEROBOT_H
 #define CONTEXTEROBOT_H
-
+#include<iostream>
 class ContexteRobot {
 private:
     double m_x, m_y, m_z;
@@ -20,6 +20,7 @@ public:
     void deplacerVers(double p_x, double p_y, double p_z);
     void ouvrirPince();
     void fermerPince();
+    void rotation(float m_angle);
 
     // Affichage
     void afficherPosition();
